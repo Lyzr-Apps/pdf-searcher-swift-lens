@@ -1,0 +1,65 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69720c56d6d0dcaec111b0a6",
+  "agent_purpose": "research",
+  "description": "Searches PDF documents using semantic retrieval and returns answers with source citations, confidence scores, and follow-up suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "string",
+      "follow_up_suggestions": [
+        "string"
+      ],
+      "context_maintained": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "query_type": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "No research documents containing key findings were found in the current knowledge base. The available document is a sample life insurance claim form for EXL Life, which outlines the standard structure and necessary information required for life insurance claims processing, not research findings. Please provide or upload the relevant research documents for further analysis.",
+      "sources": [],
+      "confidence": "0.0",
+      "follow_up_suggestions": [
+        "Can you specify the title or subject of the research documents?",
+        "Would you like a summary of the available sample insurance claim document instead?"
+      ],
+      "context_maintained": false
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-15T10:28:13Z",
+      "query_type": "exploratory"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-22T11:40:13.536268",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "No research documents containing key findings were found in the current knowledge base. The available document is a sample life insurance claim form for EXL Life, which outlines the standard structure and necessary information required for life insurance claims processing, not research findings. Please provide or upload the relevant research documents for further analysis.",
+      "sources": [],
+      "confidence": "0.0",
+      "follow_up_suggestions": [
+        "Can you specify the title or subject of the research documents?",
+        "Would you like a summary of the available sample insurance claim document instead?"
+      ],
+      "context_maintained": false
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-15T10:28:13Z",
+      "query_type": "exploratory"
+    }
+  },
+  "test_passed": true
+}

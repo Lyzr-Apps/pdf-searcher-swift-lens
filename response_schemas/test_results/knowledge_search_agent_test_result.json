@@ -1,0 +1,28 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69720c56d6d0dcaec111b0a6",
+  "test_message": "What are the key findings in the research documents?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-22T11:40:13.535154",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "No research documents containing key findings were found in the current knowledge base. The available document is a sample life insurance claim form for EXL Life, which outlines the standard structure and necessary information required for life insurance claims processing, not research findings. Please provide or upload the relevant research documents for further analysis.",
+      "sources": [],
+      "confidence": "0.0",
+      "follow_up_suggestions": [
+        "Can you specify the title or subject of the research documents?",
+        "Would you like a summary of the available sample insurance claim document instead?"
+      ],
+      "context_maintained": false
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-15T10:28:13Z",
+      "query_type": "exploratory"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"No research documents containing key findings were found in the current knowledge base. The available document is a sample life insurance claim form for EXL Life, which outlines the standard structure and necessary information required for life insurance claims processing, not research findings. Please provide or upload the relevant research documents for further analysis.\",\n    \"sources\": [],\n    \"confidence\": \"0.0\",\n    \"follow_up_suggestions\": [\n      \"Can you specify the title or subject of the research documents?\",\n      \"Would you like a summary of the available sample insurance claim document instead?\"\n    ],\n    \"context_maintained\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-15T10:28:13Z\",\n    \"query_type\": \"exploratory\"\n  }\n}"
+}

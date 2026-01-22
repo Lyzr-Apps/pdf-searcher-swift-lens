@@ -1,0 +1,79 @@
+{
+  "workflow_name": "PDF Knowledge Search Workflow",
+  "description": "Single-agent workflow for searching and answering questions from uploaded PDF documents using semantic retrieval",
+  "workflow_type": "single_agent",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "knowledge_search_agent",
+      "type": "Agent",
+      "label": "Knowledge Search Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69720c56d6d0dcaec111b0a6",
+      "agent_name": "Knowledge Search Agent",
+      "has_knowledge_base": true,
+      "rag_id": "69720c42115a3970d1740948",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Answer with Citations",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "knowledge_search_agent",
+      "type": "default"
+    },
+    {
+      "source": "knowledge_search_agent",
+      "target": "response_output",
+      "type": "default"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "69720c56d6d0dcaec111b0a6",
+      "name": "Knowledge Search Agent",
+      "type": "single",
+      "description": "Searches uploaded PDF documents using semantic retrieval, synthesizes accurate answers from relevant content chunks, and provides source citations for transparency. Maintains conversation context for follow-up questions.",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "69720c42115a3970d1740948",
+      "rag_name": "pdfdocumentknowledgebaseru1x",
+      "response_schema_file": "response_schemas/knowledge_search_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69720c42115a3970d1740948",
+      "name": "PDF Document Knowledge Base",
+      "collection_name": "pdfdocumentknowledgebaseru1x",
+      "description": "Knowledge base for storing and retrieving information from user-uploaded PDF documents using semantic search"
+    }
+  ],
+  "created_at": "2026-01-22T00:00:00Z",
+  "updated_at": "2026-01-22T00:00:00Z"
+}
